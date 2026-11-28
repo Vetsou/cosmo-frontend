@@ -1,0 +1,72 @@
+@layer components {
+  .hamburger__icon {
+    position: absolute;
+    inset: 0;
+    transition:
+      rotate 250ms ease,
+      opacity 250ms ease;
+  }
+
+  .hamburger__icon--close {
+    rotate: -90deg;
+    opacity: 0;
+  }
+
+  .hamburger[data-open="true"] .hamburger__icon--menu {
+    rotate: 90deg;
+    opacity: 0;
+  }
+
+  .hamburger[data-open="true"] .hamburger__icon--close {
+    rotate: 0deg;
+    opacity: 1;
+
+    @starting-style {
+      rotate: -90deg;
+      opacity: 0;
+    }
+  }
+
+  .mobile-menu {
+    opacity: 0;
+    transition:
+      opacity 250ms ease,
+      display 250ms allow-discrete,
+      overlay 250ms allow-discrete;
+
+    &[open] {
+      opacity: 1;
+
+      @starting-style {
+        opacity: 0;
+      }
+    }
+  }
+
+  .mobile-menu__item {
+    position: relative;
+
+    &:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      inset-inline: 0;
+      bottom: 0;
+      height: 1px;
+      background: linear-gradient(
+        to right,
+        transparent,
+        rgb(255 255 255 / 0.3),
+        transparent
+      );
+    }
+  }
+
+  .mobile-menu__link {
+    color: rgb(255 255 255 / 0.9);
+    transition: color 300ms ease;
+
+    &:hover {
+      color: var(--color-navbar-hover);
+    }
+  }
+}
