@@ -1,25 +1,27 @@
-@utility nav-link-text {
-  color: rgb(255 255 255 / 0.9);
-  transition: color 300ms ease;
+@layer components {
+  .navbar__link-text {
+    color: rgb(255 255 255 / 0.9);
+    transition: color 300ms ease;
 
-  .group:hover & {
-    color: var(--color-navbar-hover);
+    .group:hover & {
+      color: var(--color-navbar-hover);
+    }
   }
-}
 
-@utility nav-link-underline {
-  position: absolute;
-  inset-inline: 0;
-  bottom: -0.125rem;
-  height: 2px;
-  border-radius: 100%;
-  background-color: var(--color-navbar-hover);
-  box-shadow: 0 0 10px var(--color-navbar-hover);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 300ms cubic-bezier(0, 0, 0.2, 1);
+  .navbar__link-underline {
+    position: absolute;
+    inset-inline: 0;
+    bottom: -0.125rem;
+    height: 2px;
+    border-radius: 100%;
+    background-color: var(--color-navbar-hover);
+    box-shadow: 0 0 10px var(--color-navbar-hover);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 300ms cubic-bezier(0, 0, 0.2, 1);
 
-  .group:hover & {
-    transform: scaleX(1);
+    .group:hover & {
+      transform: scaleX(1);
+    }
   }
 }
