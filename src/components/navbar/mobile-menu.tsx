@@ -42,7 +42,7 @@ export function MobileMenu() {
       <dialog
         ref={dialogRef}
         onClose={() => setIsOpen(false)}
-        className="mobile-menu m-0 size-full max-h-none max-w-none overflow-hidden bg-cosmo-dark-blue/85 text-white backdrop-blur-md"
+        className="mobile-menu m-0 size-full max-h-none max-w-none overflow-hidden bg-black/30 text-white backdrop-blur-xs"
       >
         <HamburgerButton
           open
@@ -57,7 +57,7 @@ export function MobileMenu() {
                 <Link
                   to={link}
                   onClick={close}
-                  className="mobile-menu__link block py-5 text-center text-2xl"
+                  className="mobile-menu__link block py-5 text-center text-xl font-medium tracking-[0.15em] uppercase"
                 >
                   {label}
                 </Link>

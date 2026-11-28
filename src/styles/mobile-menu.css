@@ -2,6 +2,7 @@
   .hamburger__icon {
     position: absolute;
     inset: 0;
+    margin: auto;
     transition:
       rotate 250ms ease,
       opacity 250ms ease;
