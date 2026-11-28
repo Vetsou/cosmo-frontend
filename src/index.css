@@ -1,8 +1,34 @@
 @import "tailwindcss";
+@import "./styles/animations.css";
+@import "./styles/mobile-menu.css";
 
 @theme {
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+
   --color-cosmo-magenta: oklch(0.433 0.153 326.35);
   --color-cosmo-magenta-light: oklch(0.517 0.215 321.239);
   --color-cosmo-blue: oklch(0.402 0.264 264.189);
   --color-cosmo-dark-blue: oklch(0.221 0.135 264.169);
+
+  --color-navbar-hover: oklch(0.86 0.12 210);
+}
+
+@layer base {
+  body:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  /* only for development phase, need to discuss final bg-color */
+  html {
+    min-height: 100%;
+    background-color: var(--color-cosmo-dark-blue);
+    background-image: url('./assets/images/home-sky.webp');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+  }
+
+  body {
+    min-height: 100%;
+  }
 }

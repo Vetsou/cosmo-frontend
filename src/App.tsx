@@ -1,17 +1,13 @@
-import { NavLink, Outlet } from 'react-router'
+import { Outlet } from 'react-router'
+import { Navbar } from './components/navbar/navbar'
 
 function App() {
   return (
     <>
-      <nav>
-        <NavLink to="/">Home</NavLink>
-        <NavLink to="/projects">Projects</NavLink>
-        <NavLink to="/teams">Teams</NavLink>
-      </nav>
+      <Navbar />
       <main>
         <Outlet />
       </main>
-      <div>Footer</div>
     </>
   )
 }
